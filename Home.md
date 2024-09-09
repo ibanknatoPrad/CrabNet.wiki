@@ -1,6 +1,6 @@
 [Welcome to the CrabNet wiki!](https://github.com/ibanknatoPrad/CrabNet/wiki/Home/)
 
-# *on PhysiC_Chemie d'wordiguinal enad ძuАЛЕКтი Pycckuü Русский*
+# *on PhysiC_Chemie d'wordiguinal enad ძuАЛЕКтი Pycckuü Русский I/ი_🇷🇺 ი₽_RussiÅჼ*
 
 
 # Рис. 8: [Общая архитектура CrabNet и прогнозирование свойств материалов и неопределенностей.](https://www.nature.com/articles/s41524-021-00545-1/figures/8)
