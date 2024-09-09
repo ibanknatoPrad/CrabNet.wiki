@@ -15,3 +15,6 @@
 сложности восприятия букв АЗБУКАИно 🔤 ЭЛДугОй *🌈elgooglёWÖvesätt*
 
 ![image](https://github.com/user-attachments/assets/8601a371-0b2f-46d3-be4d-d3e6f805d8f2)
+
+
+[molecules-26-04475-v2.pdf](https://github.com/user-attachments/files/16930704/molecules-26-04475-v2.pdf)
