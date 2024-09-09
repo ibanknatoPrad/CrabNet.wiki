@@ -12,6 +12,6 @@
 
 РукАтВОРНЫЙ СКАЙ 
 
-сложности восприятия букв АЗБУКАИно 🔤 ЭЛДугОй *🌈elgoogle*
+сложности восприятия букв АЗБУКАИно 🔤 ЭЛДугОй *🌈elgooglё*
 
 ![image](https://github.com/user-attachments/assets/8601a371-0b2f-46d3-be4d-d3e6f805d8f2)
