@@ -8,4 +8,4 @@ Arrival after clicking Twindex Composites buttonჼ БпоПud [про пиди�
 [![image](https://github.com/user-attachments/assets/ffd1893c-0b1e-40d2-a070-df8e853059dd)
 ](https://ingenieurschemiecompra.on.drv.tw/)
 
-*gРузиЯ kanske testar schlanger p.g.a. 'მეკობრები"* 
+*gРузиЯ kanske testar schlanger p.g.a. 'მეკობრები" ექანასოველიაჼ'* 
